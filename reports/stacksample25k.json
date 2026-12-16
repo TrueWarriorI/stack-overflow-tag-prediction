@@ -1,0 +1,1054 @@
+{
+  "dataset": {
+    "source": "https://www.kaggle.com/datasets/stackoverflow/stacksample",
+    "benchmark_id": "dec53460662d46573c37c0cba4cc5e5d97d408e35326756518612697ac8e2935",
+    "sampled_questions": 25000,
+    "seed": 42,
+    "encoding": "utf-8",
+    "min_tag_count": 3,
+    "catalog_size": 2626,
+    "train_tag_count": 8207,
+    "splits": {
+      "train": {
+        "count": 20000,
+        "start": "2008-08-05T11:49:11+00:00",
+        "end": "2015-11-03T15:55:11+00:00",
+        "sha256": "61f67071f702e48a04b9a31dbe9783b469596078240428e81cf107cc21f81316"
+      },
+      "val": {
+        "count": 2500,
+        "start": "2015-11-03T16:40:23+00:00",
+        "end": "2016-04-25T10:04:39+00:00",
+        "sha256": "f64e45084e5de5198147c83ade8cad41d4d559b81b38dc4019646aa4dbe44cb3"
+      },
+      "test": {
+        "count": 2500,
+        "start": "2016-04-25T10:13:58+00:00",
+        "end": "2016-10-19T23:08:42+00:00",
+        "sha256": "16703cddbaaae297beea3aa3da123ebac30d9d08f55d562ebaca58d1aae5f691"
+      }
+    }
+  },
+  "tag_associations": [
+    {
+      "tag": ".net",
+      "associated_tag": "c#",
+      "support": 263,
+      "confidence": 0.6102088167053364,
+      "lift": 7.396470505519229
+    },
+    {
+      "tag": "swing",
+      "associated_tag": "java",
+      "support": 111,
+      "confidence": 0.9652173913043478,
+      "lift": 10.246469122126834
+    },
+    {
+      "tag": "winforms",
+      "associated_tag": "c#",
+      "support": 102,
+      "confidence": 0.8095238095238095,
+      "lift": 9.812409812409813
+    },
+    {
+      "tag": "ruby-on-rails-3",
+      "associated_tag": "ruby-on-rails",
+      "support": 67,
+      "confidence": 0.6320754716981132,
+      "lift": 30.315370345233248
+    },
+    {
+      "tag": "uitableview",
+      "associated_tag": "ios",
+      "support": 62,
+      "confidence": 0.6813186813186813,
+      "lift": 18.666265241607707
+    },
+    {
+      "tag": "codeigniter",
+      "associated_tag": "php",
+      "support": 59,
+      "confidence": 0.7468354430379747,
+      "lift": 9.191820837390457
+    },
+    {
+      "tag": "linq",
+      "associated_tag": "c#",
+      "support": 59,
+      "confidence": 0.6704545454545454,
+      "lift": 8.1267217630854
+    },
+    {
+      "tag": "jquery-ui",
+      "associated_tag": "jquery",
+      "support": 52,
+      "confidence": 0.8387096774193549,
+      "lift": 12.58379110906759
+    },
+    {
+      "tag": "android-layout",
+      "associated_tag": "android",
+      "support": 50,
+      "confidence": 0.9803921568627451,
+      "lift": 13.54132813346333
+    },
+    {
+      "tag": "css3",
+      "associated_tag": "css",
+      "support": 48,
+      "confidence": 0.6233766233766234,
+      "lift": 18.663970759779144
+    },
+    {
+      "tag": "python-2.7",
+      "associated_tag": "python",
+      "support": 47,
+      "confidence": 0.6527777777777778,
+      "lift": 13.656438865643887
+    },
+    {
+      "tag": "android-fragments",
+      "associated_tag": "android",
+      "support": 46,
+      "confidence": 0.9583333333333334,
+      "lift": 13.236648250460405
+    }
+  ],
+  "models": {
+    "popularity": {
+      "questions": 2500,
+      "test_tags": 2400,
+      "catalog_question_coverage": 0.962,
+      "catalog_assignment_coverage": 0.8064688585939588,
+      "top_k": {
+        "1": {
+          "hit_rate": 0.078,
+          "precision": 0.078,
+          "recall": 0.02862666666666669
+        },
+        "3": {
+          "hit_rate": 0.2596,
+          "precision": 0.0872000000000007,
+          "recall": 0.09240666666666676
+        },
+        "5": {
+          "hit_rate": 0.3816,
+          "precision": 0.08151999999999902,
+          "recall": 0.1479799999999993
+        }
+      },
+      "micro_f1_at_5": 0.10199179261335202,
+      "macro_f1_at_5": 0.00031262024237143705,
+      "frequency_slices": {
+        "unseen_in_train": {
+          "test_tags": 700,
+          "test_assignments": 820,
+          "catalog_coverage": 0.0,
+          "recall_at_5": 0.0
+        },
+        "train_1_to_9": {
+          "test_tags": 1073,
+          "test_assignments": 1488,
+          "catalog_coverage": 0.5779569892473119,
+          "recall_at_5": 0.0
+        },
+        "train_10_to_99": {
+          "test_tags": 565,
+          "test_assignments": 2133,
+          "catalog_coverage": 1.0,
+          "recall_at_5": 0.0
+        },
+        "train_100_plus": {
+          "test_tags": 62,
+          "test_assignments": 3041,
+          "catalog_coverage": 1.0,
+          "recall_at_5": 0.3350871423873726
+        }
+      },
+      "most_missed_tags": [
+        [
+          "python",
+          184
+        ],
+        [
+          "html",
+          129
+        ],
+        [
+          "jquery",
+          122
+        ],
+        [
+          "ios",
+          112
+        ],
+        [
+          "angularjs",
+          96
+        ],
+        [
+          "css",
+          76
+        ],
+        [
+          "c++",
+          74
+        ],
+        [
+          "swift",
+          73
+        ],
+        [
+          "mysql",
+          68
+        ],
+        [
+          "sql",
+          61
+        ],
+        [
+          "r",
+          56
+        ],
+        [
+          "node.js",
+          55
+        ],
+        [
+          "arrays",
+          50
+        ],
+        [
+          "json",
+          47
+        ],
+        [
+          "sql-server",
+          39
+        ],
+        [
+          "ruby-on-rails",
+          38
+        ],
+        [
+          "excel",
+          36
+        ],
+        [
+          "asp.net",
+          36
+        ],
+        [
+          "linux",
+          35
+        ],
+        [
+          "objective-c",
+          34
+        ]
+      ],
+      "most_overpredicted_tags": [
+        [
+          "c#",
+          2347
+        ],
+        [
+          "android",
+          2320
+        ],
+        [
+          "php",
+          2315
+        ],
+        [
+          "java",
+          2305
+        ],
+        [
+          "javascript",
+          2194
+        ]
+      ],
+      "model": "popular-tags",
+      "benchmark_id": "dec53460662d46573c37c0cba4cc5e5d97d408e35326756518612697ac8e2935",
+      "catalog_size": 2626,
+      "batch_inference_ms_per_question": null,
+      "settings": {}
+    },
+    "title-only": {
+      "questions": 2500,
+      "test_tags": 2400,
+      "catalog_question_coverage": 0.962,
+      "catalog_assignment_coverage": 0.8064688585939588,
+      "top_k": {
+        "1": {
+          "hit_rate": 0.5264,
+          "precision": 0.5264,
+          "recall": 0.20303999999999822
+        },
+        "3": {
+          "hit_rate": 0.682,
+          "precision": 0.3293333333333354,
+          "recall": 0.35789333333333373
+        },
+        "5": {
+          "hit_rate": 0.7256,
+          "precision": 0.23223999999999756,
+          "recall": 0.41207333333333346
+        }
+      },
+      "micro_f1_at_5": 0.29056150535481934,
+      "macro_f1_at_5": 0.09028295733798067,
+      "frequency_slices": {
+        "unseen_in_train": {
+          "test_tags": 700,
+          "test_assignments": 820,
+          "catalog_coverage": 0.0,
+          "recall_at_5": 0.0
+        },
+        "train_1_to_9": {
+          "test_tags": 1073,
+          "test_assignments": 1488,
+          "catalog_coverage": 0.5779569892473119,
+          "recall_at_5": 0.1196236559139785
+        },
+        "train_10_to_99": {
+          "test_tags": 565,
+          "test_assignments": 2133,
+          "catalog_coverage": 1.0,
+          "recall_at_5": 0.4022503516174402
+        },
+        "train_100_plus": {
+          "test_tags": 62,
+          "test_assignments": 3041,
+          "catalog_coverage": 1.0,
+          "recall_at_5": 0.6139427819796119
+        }
+      },
+      "most_missed_tags": [
+        [
+          "javascript",
+          102
+        ],
+        [
+          "java",
+          75
+        ],
+        [
+          "php",
+          67
+        ],
+        [
+          "python",
+          63
+        ],
+        [
+          "c#",
+          61
+        ],
+        [
+          "html",
+          55
+        ],
+        [
+          "android",
+          52
+        ],
+        [
+          "jquery",
+          43
+        ],
+        [
+          "swift",
+          41
+        ],
+        [
+          "angularjs",
+          39
+        ],
+        [
+          "c++",
+          36
+        ],
+        [
+          "ios",
+          34
+        ],
+        [
+          "angular2",
+          31
+        ],
+        [
+          "linux",
+          25
+        ],
+        [
+          "python-3.x",
+          25
+        ],
+        [
+          "node.js",
+          24
+        ],
+        [
+          "objective-c",
+          22
+        ],
+        [
+          "css",
+          21
+        ],
+        [
+          "sql-server",
+          20
+        ],
+        [
+          "html5",
+          19
+        ]
+      ],
+      "most_overpredicted_tags": [
+        [
+          "java",
+          412
+        ],
+        [
+          "c#",
+          394
+        ],
+        [
+          "javascript",
+          382
+        ],
+        [
+          "php",
+          331
+        ],
+        [
+          "jquery",
+          258
+        ],
+        [
+          "android",
+          239
+        ],
+        [
+          "html",
+          227
+        ],
+        [
+          "python",
+          171
+        ],
+        [
+          "ios",
+          166
+        ],
+        [
+          "c++",
+          161
+        ],
+        [
+          "sql",
+          156
+        ],
+        [
+          "mysql",
+          136
+        ],
+        [
+          ".net",
+          130
+        ],
+        [
+          "asp.net",
+          128
+        ],
+        [
+          "objective-c",
+          117
+        ],
+        [
+          "css",
+          114
+        ],
+        [
+          "c",
+          104
+        ],
+        [
+          "linux",
+          86
+        ],
+        [
+          "iphone",
+          81
+        ],
+        [
+          "database",
+          81
+        ]
+      ],
+      "model": "tfidf-linearsvc-title-only",
+      "benchmark_id": "dec53460662d46573c37c0cba4cc5e5d97d408e35326756518612697ac8e2935",
+      "catalog_size": 2626,
+      "batch_inference_ms_per_question": 0.2236,
+      "settings": {
+        "text_fields": "title",
+        "features": 12000,
+        "c": 1.0,
+        "dual": true,
+        "max_iterations": 20000,
+        "labels_at_iteration_limit": 0,
+        "device": "cpu",
+        "batch_size": 128,
+        "seed": 42,
+        "train_seconds": 35.41
+      }
+    },
+    "linear": {
+      "questions": 2500,
+      "test_tags": 2400,
+      "catalog_question_coverage": 0.962,
+      "catalog_assignment_coverage": 0.8064688585939588,
+      "top_k": {
+        "1": {
+          "hit_rate": 0.662,
+          "precision": 0.662,
+          "recall": 0.25390666666666695
+        },
+        "3": {
+          "hit_rate": 0.8132,
+          "precision": 0.4229333333333351,
+          "recall": 0.4541666666666672
+        },
+        "5": {
+          "hit_rate": 0.8444,
+          "precision": 0.3019200000000009,
+          "recall": 0.5265800000000009
+        }
+      },
+      "micro_f1_at_5": 0.3777399659693724,
+      "macro_f1_at_5": 0.09734236959902887,
+      "frequency_slices": {
+        "unseen_in_train": {
+          "test_tags": 700,
+          "test_assignments": 820,
+          "catalog_coverage": 0.0,
+          "recall_at_5": 0.0
+        },
+        "train_1_to_9": {
+          "test_tags": 1073,
+          "test_assignments": 1488,
+          "catalog_coverage": 0.5779569892473119,
+          "recall_at_5": 0.0678763440860215
+        },
+        "train_10_to_99": {
+          "test_tags": 565,
+          "test_assignments": 2133,
+          "catalog_coverage": 1.0,
+          "recall_at_5": 0.5372714486638537
+        },
+        "train_100_plus": {
+          "test_tags": 62,
+          "test_assignments": 3041,
+          "catalog_coverage": 1.0,
+          "recall_at_5": 0.830976652416968
+        }
+      },
+      "most_missed_tags": [
+        [
+          "html",
+          31
+        ],
+        [
+          "angular2",
+          31
+        ],
+        [
+          "javascript",
+          29
+        ],
+        [
+          "java",
+          29
+        ],
+        [
+          "c#",
+          25
+        ],
+        [
+          "python",
+          24
+        ],
+        [
+          "python-3.x",
+          23
+        ],
+        [
+          "php",
+          21
+        ],
+        [
+          "swift",
+          20
+        ],
+        [
+          "angularjs",
+          18
+        ],
+        [
+          "jquery",
+          17
+        ],
+        [
+          "linux",
+          17
+        ],
+        [
+          "ios",
+          16
+        ],
+        [
+          "css",
+          14
+        ],
+        [
+          "android",
+          13
+        ],
+        [
+          "firebase",
+          13
+        ],
+        [
+          "xamarin",
+          13
+        ],
+        [
+          ".net",
+          13
+        ],
+        [
+          "ionic-framework",
+          13
+        ],
+        [
+          "html5",
+          12
+        ]
+      ],
+      "most_overpredicted_tags": [
+        [
+          "javascript",
+          370
+        ],
+        [
+          "java",
+          364
+        ],
+        [
+          "c#",
+          317
+        ],
+        [
+          "php",
+          253
+        ],
+        [
+          "html",
+          239
+        ],
+        [
+          "jquery",
+          199
+        ],
+        [
+          "android",
+          198
+        ],
+        [
+          "python",
+          195
+        ],
+        [
+          "sql",
+          173
+        ],
+        [
+          ".net",
+          163
+        ],
+        [
+          "ios",
+          135
+        ],
+        [
+          "mysql",
+          117
+        ],
+        [
+          "asp.net",
+          114
+        ],
+        [
+          "c++",
+          113
+        ],
+        [
+          "css",
+          112
+        ],
+        [
+          "objective-c",
+          109
+        ],
+        [
+          "iphone",
+          98
+        ],
+        [
+          "linux",
+          89
+        ],
+        [
+          "database",
+          80
+        ],
+        [
+          "c",
+          79
+        ]
+      ],
+      "model": "tfidf-linearsvc",
+      "benchmark_id": "dec53460662d46573c37c0cba4cc5e5d97d408e35326756518612697ac8e2935",
+      "catalog_size": 2626,
+      "batch_inference_ms_per_question": 0.5662,
+      "settings": {
+        "text_fields": "title-body",
+        "features": 12000,
+        "c": 1.0,
+        "dual": true,
+        "device": "cpu",
+        "batch_size": 128,
+        "seed": 42,
+        "train_seconds": 99.76,
+        "max_iterations": 3000,
+        "labels_at_iteration_limit": 0
+      }
+    },
+    "distilbert": {
+      "questions": 2500,
+      "test_tags": 2400,
+      "catalog_question_coverage": 0.962,
+      "catalog_assignment_coverage": 0.8064688585939588,
+      "top_k": {
+        "1": {
+          "hit_rate": 0.5324,
+          "precision": 0.5324,
+          "recall": 0.19776666666666484
+        },
+        "3": {
+          "hit_rate": 0.6928,
+          "precision": 0.311066666666669,
+          "recall": 0.335646666666668
+        },
+        "5": {
+          "hit_rate": 0.7448,
+          "precision": 0.2195199999999963,
+          "recall": 0.3879600000000014
+        }
+      },
+      "micro_f1_at_5": 0.2746471824642178,
+      "macro_f1_at_5": 0.021265280376021656,
+      "frequency_slices": {
+        "unseen_in_train": {
+          "test_tags": 700,
+          "test_assignments": 820,
+          "catalog_coverage": 0.0,
+          "recall_at_5": 0.0
+        },
+        "train_1_to_9": {
+          "test_tags": 1073,
+          "test_assignments": 1488,
+          "catalog_coverage": 0.5779569892473119,
+          "recall_at_5": 0.0
+        },
+        "train_10_to_99": {
+          "test_tags": 565,
+          "test_assignments": 2133,
+          "catalog_coverage": 1.0,
+          "recall_at_5": 0.16549460853258322
+        },
+        "train_100_plus": {
+          "test_tags": 62,
+          "test_assignments": 3041,
+          "catalog_coverage": 1.0,
+          "recall_at_5": 0.7862545215389675
+        }
+      },
+      "most_missed_tags": [
+        [
+          "swift",
+          52
+        ],
+        [
+          "javascript",
+          38
+        ],
+        [
+          "java",
+          35
+        ],
+        [
+          "python",
+          32
+        ],
+        [
+          "c#",
+          31
+        ],
+        [
+          "angular2",
+          31
+        ],
+        [
+          "json",
+          28
+        ],
+        [
+          "angularjs",
+          28
+        ],
+        [
+          "node.js",
+          28
+        ],
+        [
+          "python-3.x",
+          26
+        ],
+        [
+          "android",
+          22
+        ],
+        [
+          "html",
+          21
+        ],
+        [
+          "pandas",
+          21
+        ],
+        [
+          "php",
+          20
+        ],
+        [
+          "jquery",
+          18
+        ],
+        [
+          "reactjs",
+          16
+        ],
+        [
+          "apache-spark",
+          15
+        ],
+        [
+          "android-studio",
+          15
+        ],
+        [
+          "arrays",
+          15
+        ],
+        [
+          "xamarin",
+          14
+        ]
+      ],
+      "most_overpredicted_tags": [
+        [
+          "c#",
+          757
+        ],
+        [
+          "java",
+          644
+        ],
+        [
+          "php",
+          490
+        ],
+        [
+          "javascript",
+          416
+        ],
+        [
+          "c++",
+          353
+        ],
+        [
+          "jquery",
+          322
+        ],
+        [
+          "html",
+          309
+        ],
+        [
+          "c",
+          307
+        ],
+        [
+          "asp.net",
+          260
+        ],
+        [
+          "python",
+          250
+        ],
+        [
+          "linux",
+          241
+        ],
+        [
+          "mysql",
+          227
+        ],
+        [
+          ".net",
+          211
+        ],
+        [
+          "sql",
+          193
+        ],
+        [
+          "iphone",
+          189
+        ],
+        [
+          "android",
+          188
+        ],
+        [
+          "objective-c",
+          183
+        ],
+        [
+          "database",
+          170
+        ],
+        [
+          "windows",
+          160
+        ],
+        [
+          "css",
+          150
+        ]
+      ],
+      "model": "distilbert",
+      "benchmark_id": "dec53460662d46573c37c0cba4cc5e5d97d408e35326756518612697ac8e2935",
+      "catalog_size": 2626,
+      "batch_inference_ms_per_question": 1.2846,
+      "settings": {
+        "checkpoint": "distilbert/distilbert-base-uncased",
+        "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+        "device": "cuda",
+        "precision": "bf16",
+        "seed": 42,
+        "batch_size": 32,
+        "max_length": 128,
+        "lr": 3e-05,
+        "max_pos_weight": 20,
+        "best_epoch": 4,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.059760931396484376,
+            "val_recall_at_5": 0.29862
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.05433598022460937,
+            "val_recall_at_5": 0.35753999999999997
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.05032755432128906,
+            "val_recall_at_5": 0.3871266666666666
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.04819832153320312,
+            "val_recall_at_5": 0.3936866666666667
+          }
+        ],
+        "train_seconds": 249.33
+      }
+    }
+  },
+  "comparisons": {
+    "title-vs-full": {
+      "baseline": "tfidf-linearsvc-title-only",
+      "candidate": "tfidf-linearsvc",
+      "test_questions": 2500,
+      "baseline_recall_at_5": 0.41207333333333346,
+      "candidate_recall_at_5": 0.5265800000000009,
+      "recall_at_5_delta": 0.11450666666666666,
+      "paired_bootstrap_95_ci": [
+        0.10209933333333332,
+        0.12732666666666664
+      ],
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 42
+    },
+    "linear-vs-distilbert": {
+      "baseline": "tfidf-linearsvc",
+      "candidate": "distilbert",
+      "test_questions": 2500,
+      "baseline_recall_at_5": 0.5265800000000009,
+      "candidate_recall_at_5": 0.3879600000000014,
+      "recall_at_5_delta": -0.13862,
+      "paired_bootstrap_95_ci": [
+        -0.15020033333333332,
+        -0.12723316666666667
+      ],
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 42
+    }
+  },
+  "autotagger_example": {
+    "title": "How do I merge two pandas DataFrames by index?",
+    "body": "The indexes partially overlap. I want to keep all index values from both DataFrames.",
+    "prediction": {
+      "tags": [
+        {
+          "tag": "pandas",
+          "margin": 0.9773105784533682
+        },
+        {
+          "tag": "python",
+          "margin": 0.817238451011022
+        },
+        {
+          "tag": "indexing",
+          "margin": -0.39204284602172224
+        },
+        {
+          "tag": "merge",
+          "margin": -0.5002185141512276
+        },
+        {
+          "tag": "lucene",
+          "margin": -0.5919558657915914
+        }
+      ]
+    }
+  }
+}
